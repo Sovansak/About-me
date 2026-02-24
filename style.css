@@ -1,0 +1,11 @@
+body {
+  margin: 20px;
+  background-color: silver;
+}
+
+h1 {
+outline: ridge;
+text-align: center;
+ color: #4B0082;
+}
+       
